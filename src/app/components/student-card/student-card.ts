@@ -1,7 +1,8 @@
 import { Component } from '@angular/core';
+import { FormsModule } from '@angular/forms';
 
 @Component({
-  imports: [],
+  imports: [FormsModule],
   selector: 'app-student-card',
   styleUrl: './student-card.css',
   templateUrl: './student-card.html',
@@ -30,4 +31,6 @@ export class StudentCard {
   decrement() {
     this.counter--
   }
+
+  
 }

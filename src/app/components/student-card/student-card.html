@@ -1,18 +1,28 @@
-<h2>Hello, {{studentName}}</h2>
+<h2>Hello, {{ studentName }}</h2>
 <p>Will learn angular for fullstack learning</p>
 
-<p>your age : {{studentAge}}</p>
-<p>course name : {{courseName}} </p>
-<p>are you learning : {{isLearning}}</p>
+<p>your age : {{ studentAge }}</p>
+<p>course name : {{ courseName }}</p>
+<p>are you learning : {{ isLearning }}</p>
 
-<p>total : {{firstNumber + secondNumber}} </p>
+<p>total : {{ firstNumber + secondNumber }}</p>
 
 <button [disabled]="isDisabled">Submit</button>
-<img [src]="imageUrl" alt="logo">
+<img [src]="imageUrl" alt="logo" />
 
-<p>{{message}}</p>
-<button (click)="showMessage()" >Click Me</button>
+<p>{{ message }}</p>
+<button (click)="showMessage()">Click Me</button>
 
-<p> {{counter}} </p>
+<p>{{ counter }}</p>
 <button (click)="increment()">increase counter</button>
-<button (click)="decrement()">decrease counter</button>
+<button (click)="decrement()">decrease counter</button><br /><br />
+
+<label for="studentName">name</label>
+<input type="text" [(ngModel)]="studentName" />
+<p>Hello, {{ studentName }}!</p>
+
+<br /><br />
+
+<label for="courseName">course</label>
+<input type="text" [(ngModel)]="courseName" />
+<p>your course is {{ courseName }}!</p>
