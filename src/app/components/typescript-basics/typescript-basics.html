@@ -4,3 +4,16 @@
 <p>Learning : {{isLearning}} </p>
 <p>Marks : {{marks}}</p>
 <p>Course : {{course}} </p>
+
+<h3>Original Marks : {{marks}}</h3>
+<h3>Bonus Marks : {{calculateBonusMarks()}}</h3>
+<h3>Eligible : {{isEligible()}} </h3>
+<button (click)="displayMessage()" >Display Message</button><br><br>
+
+<label for="studentMarks">Enter your marks</label>
+<input type="text" [(ngModel)]="studentMarks">
+<button (click)="isPassed()" >check Result</button>
+<p>{{resultMessage}}</p>
+
+<p>{{calculateTotal(40,50)}}</p>
+<p>{{checkEligibility(35)}}</p>
