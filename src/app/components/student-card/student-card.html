@@ -9,3 +9,10 @@
 
 <button [disabled]="isDisabled">Submit</button>
 <img [src]="imageUrl" alt="logo">
+
+<p>{{message}}</p>
+<button (click)="showMessage()" >Click Me</button>
+
+<p> {{counter}} </p>
+<button (click)="increment()">increase counter</button>
+<button (click)="decrement()">decrease counter</button>

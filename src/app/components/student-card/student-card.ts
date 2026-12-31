@@ -17,4 +17,17 @@ export class StudentCard {
 
   imageUrl = 'https://img.freepik.com/free-vector/bird-colorful-logo-gradient-vector_343694-1365.jpg?semt=ais_hybrid&w=740&q=80'
   isDisabled = true
+
+  message = ''
+  showMessage() {
+    this.message = "You clicked the Button!"
+  }
+
+  counter = 0
+  increment() {
+    this.counter++
+  }
+  decrement() {
+    this.counter--
+  }
 }
