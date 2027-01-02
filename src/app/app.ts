@@ -6,9 +6,10 @@ import { TypescriptBasics } from './components/typescript-basics/typescript-basi
 import {ClassesDemo} from './components/classes-demo/classes-demo';
 import { BankAccount } from './models/bankAccount';
 import { AccessModifiers } from './components/access-modifiers/access-modifiers';
+import { EncapsulationDemo } from './components/encapsulation-demo/encapsulation-demo';
 
 @Component({
-  imports: [RouterOutlet, Welcome, StudentCard, TypescriptBasics, ClassesDemo, AccessModifiers],
+  imports: [RouterOutlet, Welcome, StudentCard, TypescriptBasics, ClassesDemo, AccessModifiers, EncapsulationDemo],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
