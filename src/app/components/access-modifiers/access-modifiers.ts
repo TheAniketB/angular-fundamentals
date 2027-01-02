@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { BankAccount, SavingAccount } from '../../models/bankAccount';
+import { BankAccount, Electronics, Model, SavingAccount, SmartPhone } from '../../models/bankAccount';
 
 @Component({
   imports: [],
@@ -18,5 +18,16 @@ export class AccessModifiers {
     this.savingAccount1.showBalance()
     this.savingAccount1.displayBranchName()
 
+  }
+
+  gadget1 = new Model("lenovo", "laptop", "yxz")
+  showGadget() {
+    this.gadget1.displayMessage()
+
+  }
+
+  phone1 = new SmartPhone("Samsung", "Phone", 16, 256)
+  showPhone() {
+    this.phone1.displayMessage()
   }
 }
